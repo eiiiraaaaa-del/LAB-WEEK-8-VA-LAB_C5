@@ -20,5 +20,3 @@ Not every enumeration attempt successfully returned the expected information. So
 -  Identify possible information disclosure and insecure service configurations.
 -  Compare results from different enumeration tools.
 -  Record evidence, explain the findings and state the limitations of each test.servations made and outcomes recorded during the practical session. 
-
-<img width="2560" height="1600" alt="Screenshot 2026-12-19 091445" src="https://github.com/user-attachments/assets/8ac9a6b6-6b98-4648-b8de-0b3994f24d5f" />
